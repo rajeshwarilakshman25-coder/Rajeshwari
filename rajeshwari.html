@@ -1,0 +1,304 @@
+Rajeshwari<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L.Rajeshwari - Nanan Mudhalvan Portfolio</title>
+    <!-- Tailwind CSS CDN for modern and responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter for clean typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Gradient background for a vibrant look */
+            background: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%);
+            animation: gradientAnimation 15s ease infinite;
+        }
+
+        @keyframes gradientAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Custom scrollbar for a sleek look */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body class="text-gray-900 leading-normal antialiased min-h-screen flex flex-col">
+
+    <!-- Header Section -->
+    <header class="bg-white bg-opacity-90 shadow-lg py-4 px-6 rounded-b-3xl mb-8 md:mb-12 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center flex-wrap">
+            <h1 class="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">L.Rajeshwari</h1>
+            <nav class="mt-4 md:mt-0">
+                <ul class="flex space-x-6 text-lg font-medium">
+                    <li><a href="#about" class="text-gray-700 hover:text-purple-600 transition duration-300 ease-in-out">About</a></li>
+                    <li><a href="#skills" class="text-gray-700 hover:text-purple-600 transition duration-300 ease-in-out">Skills</a></li>
+                    <li><a href="#projects" class="text-gray-700 hover:text-purple-600 transition duration-300 ease-in-out">Projects</a></li>
+                    <li><a href="#contact" class="text-gray-700 hover:text-purple-600 transition duration-300 ease-in-out">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container mx-auto px-4 py-8 flex-grow">
+
+        <!-- Hero Section -->
+        <section id="hero" class="text-center bg-white bg-opacity-90 p-8 md:p-12 rounded-3xl shadow-xl mb-12 transform hover:scale-105 transition-transform duration-500 ease-in-out">
+            <div class="flex items-center justify-center mb-6">
+                <!-- Placeholder for a profile image/avatar -->
+                <img src="https://placehold.co/150x150/6A0DAD/FFFFFF?text=LS" alt="L.Rajeshwari" class="rounded-full border-4 border-purple-500 shadow-lg">
+            </div>
+            <h2 class="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-green-600 mb-4 animate-pulse">
+                Hello, I'm L.Rajeshwari
+            </h2>
+            <p class="text-2xl text-gray-800 font-medium mb-6">
+                Aspiring Computer Science Professional from the <span class="text-indigo-600">Computer Science Department</span>
+            </p>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                A passionate and dedicated student eager to explore the vast world of technology and innovation.
+                Committed to learning and applying cutting-edge solutions to real-world challenges.
+            </p>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="bg-white bg-opacity-90 p-8 md:p-12 rounded-3xl shadow-xl mb-12 transform hover:scale-105 transition-transform duration-500 ease-in-out">
+            <h3 class="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-teal-600 mb-6 text-center">
+                <i class="fas fa-user-circle mr-3"></i>About Me
+            </h3>
+            <div class="text-lg text-gray-700 space-y-4">
+                <p>
+                    I am L.Rajeshwari, currently pursuing my studies in the Computer Science Department under the Nanan Mudhalvan initiative. My journey in computer science began with a profound curiosity for how technology shapes our world and a desire to contribute to its evolution.
+                </p>
+                <p>
+                    My academic focus includes strong fundamentals in programming, data structures, and algorithms. I am particularly interested in web development and artificial intelligence, constantly seeking opportunities to deepen my understanding and practical skills in these areas. I thrive on problem-solving and enjoy the challenge of turning complex ideas into functional and efficient solutions.
+                </p>
+                <p>
+                    Through the Nanan Mudhalvan program, I've gained valuable insights and mentorship, fostering a growth mindset and a commitment to continuous learning. I am excited to leverage my skills and passion to contribute to innovative projects and make a tangible impact.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="bg-white bg-opacity-90 p-8 md:p-12 rounded-3xl shadow-xl mb-12 transform hover:scale-105 transition-transform duration-500 ease-in-out">
+            <h3 class="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-red-600 mb-6 text-center">
+                <i class="fas fa-code mr-3"></i>Skills
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-lg">
+                <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h4 class="text-xl font-semibold text-gray-800 mb-3"><i class="fas fa-laptop-code text-blue-500 mr-2"></i>Programming Languages</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>C++</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h4 class="text-xl font-semibold text-gray-800 mb-3"><i class="fas fa-globe text-purple-500 mr-2"></i>Web Development</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>HTML5, CSS3</li>
+                        <li>Tailwind CSS</li>
+                        <li>Responsive Design</li>
+                        <li>Basic React (Learning)</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h4 class="text-xl font-semibold text-gray-800 mb-3"><i class="fas fa-database text-green-500 mr-2"></i>Databases</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>MySQL</li>
+                        <li>MongoDB (Basic)</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h4 class="text-xl font-semibold text-gray-800 mb-3"><i class="fas fa-cogs text-pink-500 mr-2"></i>Tools & Technologies</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Git, GitHub</li>
+                        <li>VS Code</li>
+                        <li>Figma (Basic UI/UX)</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h4 class="text-xl font-semibold text-gray-800 mb-3"><i class="fas fa-brain text-yellow-500 mr-2"></i>AI/ML (Foundational)</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Basic Concepts</li>
+                        <li>Data Analysis</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h4 class="text-xl font-semibold text-gray-800 mb-3"><i class="fas fa-lightbulb text-indigo-500 mr-2"></i>Soft Skills</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Problem-Solving</li>
+                        <li>Teamwork</li>
+                        <li>Communication</li>
+                        <li>Adaptability</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="bg-white bg-opacity-90 p-8 md:p-12 rounded-3xl shadow-xl mb-12 transform hover:scale-105 transition-transform duration-500 ease-in-out">
+            <h3 class="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-blue-600 mb-6 text-center">
+                <i class="fas fa-project-diagram mr-3"></i>Projects
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-lg">
+                <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300 border-l-4 border-blue-500">
+                    <h4 class="text-2xl font-semibold text-gray-800 mb-3">Student Management System</h4>
+                    <p class="text-gray-700 mb-4">
+                        A desktop application developed using Python and MySQL to manage student records, including
+                        enrollment, grades, and attendance. Features include user authentication and data persistence.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-blue-200 text-blue-800 text-sm font-medium px-2.5 py-0.5 rounded-full">Python</span>
+                        <span class="bg-blue-200 text-blue-800 text-sm font-medium px-2.5 py-0.5 rounded-full">MySQL</span>
+                        <span class="bg-blue-200 text-blue-800 text-sm font-medium px-2.5 py-0.5 rounded-full">GUI</span>
+                    </div>
+                    <a href="#" class="text-blue-600 hover:underline font-medium flex items-center">
+                        View Project <i class="fas fa-external-link-alt ml-2 text-sm"></i>
+                    </a>
+                </div>
+
+                <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300 border-l-4 border-green-500">
+                    <h4 class="text-2xl font-semibold text-gray-800 mb-3">Simple E-commerce Website</h4>
+                    <p class="text-gray-700 mb-4">
+                        A responsive front-end e-commerce prototype built with HTML, CSS (Tailwind CSS), and JavaScript.
+                        Showcases product listings, a shopping cart, and basic filtering functionality.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-green-200 text-green-800 text-sm font-medium px-2.5 py-0.5 rounded-full">HTML</span>
+                        <span class="bg-green-200 text-green-800 text-sm font-medium px-2.5 py-0.5 rounded-full">CSS</span>
+                        <span class="bg-green-200 text-green-800 text-sm font-medium px-2.5 py-0.5 rounded-full">Tailwind CSS</span>
+                        <span class="bg-green-200 text-green-800 text-sm font-medium px-2.5 py-0.5 rounded-full">JavaScript</span>
+                    </div>
+                    <a href="#" class="text-green-600 hover:underline font-medium flex items-center">
+                        View Project <i class="fas fa-external-link-alt ml-2 text-sm"></i>
+                    </a>
+                </div>
+
+                <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300 border-l-4 border-purple-500">
+                    <h4 class="text-2xl font-semibold text-gray-800 mb-3">Basic AI Chatbot</h4>
+                    <p class="text-gray-700 mb-4">
+                        A simple rule-based chatbot implemented in Python that can answer predefined queries and
+                        provide basic information. A foundational step into natural language processing.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-purple-200 text-purple-800 text-sm font-medium px-2.5 py-0.5 rounded-full">Python</span>
+                        <span class="bg-purple-200 text-purple-800 text-sm font-medium px-2.5 py-0.5 rounded-full">AI Basics</span>
+                        <span class="bg-purple-200 text-purple-800 text-sm font-medium px-2.5 py-0.5 rounded-full">NLP</span>
+                    </div>
+                    <a href="#" class="text-purple-600 hover:underline font-medium flex items-center">
+                        View Project <i class="fas fa-external-link-alt ml-2 text-sm"></i>
+                    </a>
+                </div>
+
+                <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300 border-l-4 border-red-500">
+                    <h4 class="text-2xl font-semibold text-gray-800 mb-3">Data Visualization Dashboard</h4>
+                    <p class="text-gray-700 mb-4">
+                        A web-based dashboard using HTML, CSS, and JavaScript to display statistical data
+                        with interactive charts and graphs, utilizing a dummy dataset.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-red-200 text-red-800 text-sm font-medium px-2.5 py-0.5 rounded-full">HTML</span>
+                        <span class="bg-red-200 text-red-800 text-sm font-medium px-2.5 py-0.5 rounded-full">CSS</span>
+                        <span class="bg-red-200 text-red-800 text-sm font-medium px-2.5 py-0.5 rounded-full">JavaScript</span>
+                        <span class="bg-red-200 text-red-800 text-sm font-medium px-2.5 py-0.5 rounded-full">Data Viz</span>
+                    </div>
+                    <a href="#" class="text-red-600 hover:underline font-medium flex items-center">
+                        View Project <i class="fas fa-external-link-alt ml-2 text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-white bg-opacity-90 p-8 md:p-12 rounded-3xl shadow-xl mb-12 transform hover:scale-105 transition-transform duration-500 ease-in-out text-center">
+            <h3 class="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-indigo-600 mb-6">
+                <i class="fas fa-envelope mr-3"></i>Get In Touch
+            </h3>
+            <p class="text-xl text-gray-700 mb-6">
+                I'm always open to new opportunities and collaborations. Feel free to reach out!
+            </p>
+            <div class="flex flex-col items-center justify-center space-y-4 md:space-y-0 md:flex-row md:space-x-6">
+                <p id="email-display" class="text-2xl font-semibold text-gray-800 p-4 bg-gray-100 rounded-xl shadow-inner break-all">
+                    rajeshwari.lakshman25@gmail.com
+                </p>
+                <button onclick="copyEmail()" class="bg-gradient-to-r from-purple-500 to-pink-500 text-white font-bold py-3 px-6 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 ease-in-out flex items-center">
+                    <i class="fas fa-copy mr-2"></i> Copy Email
+                </button>
+            </div>
+            <div id="copy-message" class="mt-4 text-green-700 font-semibold opacity-0 transition-opacity duration-500">Email copied to clipboard!</div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-white bg-opacity-90 py-6 px-6 rounded-t-3xl mt-8 md:mt-12 shadow-inner">
+        <div class="container mx-auto text-center text-gray-700">
+            <p>&copy; 2025 L.Rajeshwari. All rights reserved. <span class="font-medium text-purple-600">Nanan Mudhalvan Initiative.</span></p>
+        </div>
+    </footer>
+
+    <script>
+        /**
+         * Copies the email address to the clipboard and shows a confirmation message.
+         */
+        function copyEmail() {
+            const email = document.getElementById('email-display').innerText;
+            // Using document.execCommand('copy') for broader iframe compatibility
+            const textarea = document.createElement('textarea');
+            textarea.value = email;
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                const messageDiv = document.getElementById('copy-message');
+                messageDiv.classList.remove('opacity-0');
+                messageDiv.classList.add('opacity-100');
+                setTimeout(() => {
+                    messageDiv.classList.remove('opacity-100');
+                    messageDiv.classList.add('opacity-0');
+                }, 2000); // Hide message after 2 seconds
+            } catch (err) {
+                console.error('Failed to copy email: ', err);
+                // Fallback for browsers that don't support execCommand or when it fails
+                alert('Failed to copy email. Please copy it manually: ' + email); // Using alert only as a last resort fallback
+            } finally {
+                document.body.removeChild(textarea);
+            }
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
